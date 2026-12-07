@@ -1,7 +1,7 @@
 {% set gcc_constraint = ">=6,<16.0a0" %}
 {% set gcc_min_constraint = ">=6" %}
 {% set name = "cuda-nvcc-impl" %}
-{% set version = "13.5.37" %}
+{% set version = "13.5.79" %}
 {% set cuda_version = "13.5" %}
 {% set cuda_version_next_major = (cuda_version.split(".")[0]|int + 1)|string + ".0a0" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
@@ -23,28 +23,28 @@
 {% set exists = "which" %}  # [not win]
 {% set exists = "where" %}  # [win]
 
-{% set nvcc_sha256 = "ac41262734f3c62cd75a502081cfae093b03b846d7f9274d8b1eb41f83209b96" %}  # [linux64]
-{% set nvcc_sha256 = "0c6756fdda5a4c5159dc5181788bd68c9d261e71d6f299ebb241185e113254a3" %}  # [aarch64 and arm_variant_type == "sbsa"]
-{% set nvcc_sha256 = "daf9ea2304917ea6426be5fbe0e86c34cccc07c4f593cbc9070da54a8f7f4b27" %}  # [win and not arm64]
-{% set nvcc_sha256 = "95257306e88e163f6c23ddba8708111db0422ec18b7901e121bfe21acff5ea98" %}  # [win and arm64]
+{% set nvcc_sha256 = "76d11137cd996c32fbc81e6100625767101d6134a7f0a8d53ed6cbe8cb92b98d" %}  # [linux64]
+{% set nvcc_sha256 = "604d9e5eaaa0b6e299a7a34ea7ab12ef96a13d93ad0328c4c1c40d8457a04028" %}  # [aarch64 and arm_variant_type == "sbsa"]
+{% set nvcc_sha256 = "e65a7099659847ab60ab585a476a9650de67b5a62db1c54a29e628f171073090" %}  # [win and not arm64]
+{% set nvcc_sha256 = "60d57aa7e28401d2745e93a2e2ee2d0acda95991ff35523ce0af9a6791753371" %}  # [win and arm64]
 #{% set nvcc_sha256 = "2eb267e6ebbe17e5ebc593bae8b83fa927c3e53cbf43ef5c614eff6c94053d10" %}  # [aarch64 and arm_variant_type == "tegra"]
 
-{% set crt_sha256 = "0df5c0ca27392152f370751c82b27ff1ab67661e4810cfc7248e2e03479c9ae0" %}  # [linux64]
-{% set crt_sha256 = "65d373eead42f1544363027c9ee3e6e6eb223c27743749e84ce1e9595bc71b33" %}  # [aarch64 and arm_variant_type == "sbsa"]
-{% set crt_sha256 = "acf9730a9731f08fab5719684ed3e64f16cb592571c700bfa342fe32d3ca2047" %}  # [win and not arm64]
-{% set crt_sha256 = "d473996aed38f077a59fdf3bae637da5f424dc41dc3db26a7eedf3f5710d2144" %}  # [win and arm64]
+{% set crt_sha256 = "4112b29757a19e88b2a3e580575f067b16e2699d331b4323967ee1951bc7be5c" %}  # [linux64]
+{% set crt_sha256 = "8fbdf0f620f8a899afb39f4b6f246f4c27e68cdf1c6658fade3e019fe29ffb82" %}  # [aarch64 and arm_variant_type == "sbsa"]
+{% set crt_sha256 = "e4e5bd6e8cdacc935e85c82c26fca462cbfdd13eb73b6b4928e96c3f1cadcde9" %}  # [win and not arm64]
+{% set crt_sha256 = "711fd5ef00d43375ea01d839e1c898dfb259d9478b5a91f1cd92eb824378a917" %}  # [win and arm64]
 #{% set crt_sha256 = "2eb267e6ebbe17e5ebc593bae8b83fa927c3e53cbf43ef5c614eff6c94053d10" %}  # [aarch64 and arm_variant_type == "tegra"]
 
-{% set nvvm_sha256 = "8dd4866e387f0ce2259e8dcc91bebdbb59f84c6d4505b3bba46ae91b9a11dd16" %}  # [linux64]
-{% set nvvm_sha256 = "6c79308860d5eb47c6dd3693652a4d7cd430050438d31d5f036aa0b19583f2ea" %}  # [aarch64 and arm_variant_type == "sbsa"]
-{% set nvvm_sha256 = "0cb16fa041acd156b3654b66f182f65373a4ebfd4c2353ce7303f4d1b1eb88b2" %}  # [win and not arm64]
-{% set nvvm_sha256 = "69c107867727c4bc2d52c4db8307256ec6f5207eeb466526d774bd8bc390208e" %}  # [win and arm64]
+{% set nvvm_sha256 = "00f710d7596767458b8fb40ed184d7649ec6861e88666cd96288b5daa46ec130" %}  # [linux64]
+{% set nvvm_sha256 = "57c0e48c681259a15d28dbb9c7693e5ffa119f3e19db1eb590f1a9c2e2bf0fac" %}  # [aarch64 and arm_variant_type == "sbsa"]
+{% set nvvm_sha256 = "b2181535fdbcb91887c3aa12db7d4decbc851b0d0d400b83994dc5dc036fc74b" %}  # [win and not arm64]
+{% set nvvm_sha256 = "f7bb1f00e28f358cbd4ba72d3acae15c1353fce8ff34211d0be79c41d41af885" %}  # [win and arm64]
 #{% set nvvm_sha256 = "2eb267e6ebbe17e5ebc593bae8b83fa927c3e53cbf43ef5c614eff6c94053d10" %}  # [aarch64 and arm_variant_type == "tegra"]
 
-{% set libnvptxcompiler_sha256 = "e92761c2c83fdbe1c582aab568e684371c3023e88b7b4c6fb3d92e3feb160b67" %}  # [linux64]
-{% set libnvptxcompiler_sha256 = "8f5503e8a7ced0e676ce327eb83f5a1650b59f54d66e6cf704d2d4ee9583eb2d" %}  # [aarch64 and arm_variant_type == "sbsa"]
-{% set libnvptxcompiler_sha256 = "830ec07b03aa0c4fc99932af62bf97e9eb0ecd06a4abe77d76f1907178aab0e3" %}  # [win and not arm64]
-{% set libnvptxcompiler_sha256 = "678b11ef15fe634a89214b4c2d9fba620b5e64ba225475797374a344a0486206" %}  # [win and arm64]
+{% set libnvptxcompiler_sha256 = "26eb91b5145dcad044a05f37601cc7a1bc4c5d671a188f08a0d20d9c7146d619" %}  # [linux64]
+{% set libnvptxcompiler_sha256 = "2802c16ad6f4d4ad5e701dfefca065bac10af4341cadcb22482be2bcfc237cec" %}  # [aarch64 and arm_variant_type == "sbsa"]
+{% set libnvptxcompiler_sha256 = "f02f18111ab51bfa08bc93dfcc660989ad58dc7543a34601c45635e410f54498" %}  # [win and not arm64]
+{% set libnvptxcompiler_sha256 = "b29c266caea2c327aef6d0353c73f7a6af89dcdfd20f1ce0ee19f5e9fe49e229" %}  # [win and arm64]
 #{% set libnvptxcompiler_sha256 = "2eb267e6ebbe17e5ebc593bae8b83fa927c3e53cbf43ef5c614eff6c94053d10" %}  # [aarch64 and arm_variant_type == "tegra"]
 
 package:
